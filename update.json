@@ -1,0 +1,15 @@
+{
+    "schema_version":  1,
+    "android":  {
+                    "version_code":  10,
+                    "version_name":  "1.0",
+                    "changelog":  "Initial public v1.0 release: dark minimalist UI, morphing Snow/Base toggle, resilient bypass stack, and automatic in-app updates.",
+                    "urls":  [
+                                 "https://github.com/agyless/agyless/releases/download/v1.0/Agyless-Android-v1.0.apk"
+                             ],
+                    "sha256":  "b3f20dbbdfb228cd02934842581af0a9dedf73335ce12aec45b890862b09d437",
+                    "size_bytes":  2144171,
+                    "mandatory":  false,
+                    "min_supported_version_code":  0
+                }
+}
